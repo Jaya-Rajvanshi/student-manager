@@ -38,7 +38,9 @@ student-manager/
 ## ▶️ How to Run
 
 ### 1. Clone the repository
+
 git clone https://github.com/Jaya-Rajvanshi/student-manager.git
+
 cd student-manager-cli
 
 ---
@@ -57,7 +59,9 @@ python app.py search Ron
 ---
 
 ## 🧪 Run Tests
+
 pip install pytest
+
 pytest test_app.py
 
 ---
